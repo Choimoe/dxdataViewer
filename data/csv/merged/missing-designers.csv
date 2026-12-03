@@ -537,8 +537,6 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 358,毒占欲,DECO*27,niconico＆ボーカロイド,,std,advanced,7,7,-,287,16,9,,4,316,false,true,false
 359,YU-MU,岸田教団＆THE明星ロケッツ,東方Project,maimai PiNK,std,basic,4,4,-,110,6,9,,2,127,false,true,true
 359,YU-MU,岸田教団＆THE明星ロケッツ,東方Project,maimai PiNK,std,advanced,8,8.2,-,218,47,7,,10,282,false,true,true
-360,物凄い勢いでけーねが物凄いうた,Halozy,東方Project,maimai PiNK,dx,basic,3,3,-,118,9,4,7,20,158,false,true,true
-360,物凄い勢いでけーねが物凄いうた,Halozy,東方Project,maimai PiNK,dx,advanced,7,7,-,204,12,6,28,8,258,false,true,true
 360,物凄い勢いでけーねが物凄いうた,Halozy,東方Project,maimai PiNK,std,basic,5,5,-,135,6,4,,4,149,false,true,true
 360,物凄い勢いでけーねが物凄いうた,Halozy,東方Project,maimai PiNK,std,advanced,8,8,-,251,20,28,,22,321,false,true,true
 362,BETTER CHOICE,Jimmy Weckl feat.高貴みな,maimai,maimai ORANGE,std,basic,4,4,-,107,11,4,,6,128,false,true,true
@@ -3384,7 +3382,7 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 11986,AiAe,DJ'TEKINA//SOMETHING a.k.a ゆよゆっぺ,ゲーム＆バラエティ,,dx,basic,5,5,-,233,17,6,13,8,277,false,true,false
 11986,AiAe,DJ'TEKINA//SOMETHING a.k.a ゆよゆっぺ,ゲーム＆バラエティ,,dx,advanced,8,8,-,319,15,7,31,3,375,false,true,false
 100018,[協]Love You,Q;indivi [cover],宴会場,maimai でらっくす BUDDiES,utage,【協】,12?,12,,268,44,30,,6,348,true,true,true
-100022,[蔵]In Chaos,Hiro「Crackin’DJ」,宴会場,maimai でらっくす BUDDiES,DX,basic,14+?,14.7,-,824,,110,,9,943,false,false,true
+100022,[蔵]In Chaos,Hiro「Crackin’DJ」,宴会場,maimai でらっくす BUDDiES,utage,【蔵】,14+?,14.6,,,,,,,,true,true,true
 100070,[即]ジングルベル,SEGA Sound Unit [H.],maimai,,dx,basic,5,5,-,144,12,3,6,10,175,false,true,false
 100070,[即]ジングルベル,SEGA Sound Unit [H.],maimai,,dx,advanced,7+,7.8,-,242,9,6,23,4,284,false,true,false
 100070,[即]ジングルベル,SEGA Sound Unit [H.],maimai,,std,basic,6,6,-,139,13,2,,3,157,false,true,false
@@ -3397,8 +3395,7 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 100224,[傾]ウサテイ,あまね＋ビートまりお(COOL＆CREATE),東方Project,maimai GreeN,std,advanced,8,8.2,-,224,28,12,,5,269,false,true,true
 100227,[は]Garakuta Doll Play,t+pazolite,宴会場,maimai でらっくす BUDDiES,utage,【は】,14?,14,,659,52,202,,20,933,true,true,true
 100230,[宴]CYCLES,Masayoshi Minoshima feat. 綾倉盟,宴会場,maimai でらっくす BUDDiES,utage,【宴】,13?,13,,357,,361,,62,780,true,true,true
-100259,[協]ぽっぴっぽー, ,niconico & VOCALOID,maimai GreeN,SD,basic,4,4,-,109,3,2,,2,116,false,false,true
-100259,[協]ぽっぴっぽー, ,niconico & VOCALOID,maimai GreeN,SD,advanced,7,7.5,-,234,2,14,,18,268,false,false,true
+100259,[協]ぽっぴっぽー, ,宴会場,maimai GreeN,utage,【協】,13+?,13.6,,,,,,,,true,true,true
 100282,[撫]からくりピエロ,40mP,niconico & VOCALOID,maimai GreeN PLUS,SD,basic,3,3,-,107,,5,,2,114,false,false,true
 100282,[撫]からくりピエロ,40mP,niconico & VOCALOID,maimai GreeN PLUS,SD,advanced,6,6.6,-,162,10,16,,5,193,false,false,true
 100305,[星]POP STAR,平井堅 [cover],POPS＆アニメ,maimai GreeN PLUS,std,basic,3,3,-,118,4,4,,6,132,false,true,true
@@ -3446,10 +3443,9 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 110417,[習]ウミユリ海底譚,n-buna,宴会場,maimai でらっくす PRiSM,utage,【習】,12+?,12.7,,549,7,109,,1,666,true,true,true
 110532,[奏]洗脳,ゆりん・柿チョコ×Neru,宴会場,maimai でらっくす PRiSM,utage2p,【奏】,12+?,12.7,,1169,110,124,,18,1421,true,true,true
 110553,[奏]チュルリラ・チュルリラ・ダッダッダ！,和田たけあき(くらげP),宴会場,maimai でらっくす BUDDiES,utage2p,【奏】,13?,13,,1004,65,271,130,93,1563,true,true,true
-110579,[協]ポップミュージックは僕のもの,ONIGAWARA,流行&动漫,maimai MURASAKi,SD,basic,4,4,-,115,26,7,,4,152,false,false,true
-110579,[協]ポップミュージックは僕のもの,ONIGAWARA,流行&动漫,maimai MURASAKi,SD,advanced,7,7,-,335,22,19,,7,383,false,false,true
-110606,[右]The wheel to the right,Sampling Masters MEGA,宴会場,maimai でらっくす BUDDiES,DX,basic,14+?,14.7,-,603,20,185,,200,1008,false,false,true
-110631,[逆]KING is BACK!!,A-One,宴会場,maimai でらっくす BUDDiES,DX,basic,13+?,13.7,-,777,24,138,,96,1035,false,false,true
+110579,[協]ポップミュージックは僕のもの,ONIGAWARA,宴会場,maimai MURASAKi,utage,【協】,12+?,12.6,,,,,,,,true,true,true
+110606,[右]The wheel to the right,Sampling Masters MEGA,宴会場,maimai でらっくす BUDDiES,utage,【右】,14+?,14.6,,,,,,,,true,true,true
+110631,[逆]KING is BACK!!,A-One,宴会場,maimai でらっくす BUDDiES,utage,【逆】,13+?,13.6,,,,,,,,true,true,true
 110647,[協]エイリアンエイリアン,ナユタン星人,宴会場,maimai でらっくす BUDDiES,utage2p,【協】,13?,13,,722,340,115,109,171,1457,true,true,true
 110684,[一]もうみんなしねばいいのに,谷屋楽,宴会場,maimai MiLK,utage,【一】,14+?,14.7,,496,66,97,290,204,1153,true,true,true
 110766,[邪]アマノジャクリバース feat. ｙｔｒ,魂音泉,宴会場,MiLK PLUS,utage,【邪】,13+?,13.7,,115,,128,1,2,246,true,true,true
@@ -3461,8 +3457,7 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 111113,[回]ハム太郎とっとこうた,ハムちゃんず [covered by 光吉猛修],宴会場,maimai でらっくす PRiSM PLUS,utage,【回】,13?,13,,421,78,81,36,58,674,true,true,true
 111156,[奏]マイオドレ！舞舞タイム,キノシタ feat. そらみこ (ホロライブ ときのそら＆さくらみこ),宴会場,,utage2p,【奏】,12+?,12.7,,987,103,216,69,115,1490,true,true,false
 111188,[藍]絶え間なく藍色,獅子志司,宴会場,maimai でらっくす Splash,utage,【藍】,13?,13,,505,2,109,35,1,652,true,true,true
-111222,[光]BREaK! BREaK! BREaK!,HiTECH NINJA vs Cranky,舞萌,maimai でらっくす Splash,DX,basic,5,5,-,172,10,8,,17,207,false,false,true
-111222,[光]BREaK! BREaK! BREaK!,HiTECH NINJA vs Cranky,舞萌,maimai でらっくす Splash,DX,advanced,8,8.5,-,321,17,14,26,36,414,false,false,true
+111222,[光]BREaK! BREaK! BREaK!,HiTECH NINJA vs Cranky,宴会場,maimai でらっくす Splash,utage,【光】,14+?,14.6,,,,,,,,true,true,true
 111234,[星]ほしぞらスペクタクル,奏音,宴会場,maimai でらっくす PRiSM,utage,【星】,14?,14,,1127,,69,,26,1222,true,true,true
 111325,[奏]テレキャスタービーボーイ,すりぃ,宴会場,maimai でらっくす BUDDiES,utage2p,【奏】,12+?,12.7,,944,120,118,56,30,1268,true,true,true
 111355,[協]ラグトレイン,稲葉曇,宴会場,maimai でらっくす BUDDiES,utage2p,【協】,13?,13,,355,139,106,266,389,1255,true,true,true
@@ -3476,8 +3471,7 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 111479,[覚]Hainuwele,ETIA.,宴会場,maimai でらっくす PRiSM PLUS,utage,【覚】,13+?,13.7,,151,24,159,,56,390,true,true,true
 111488,[覚]スカーレット警察のゲットーパトロール24時,七条レタスグループ,宴会場,maimai でらっくす BUDDiES,utage2p,【覚】,12?,12,,182,8,68,170,34,462,true,true,true
 111513,[回]回る空うさぎ,Orangestar,宴会場,maimai でらっくす BUDDiES,utage,【回】,11?,11,,,,32,221,1,254,true,true,true
-111516,[蔵]Aegleseeker,Silentroom vs Frums,其他游戏,maimai でらっくす FESTiVAL,DX,basic,5,5,-,184,19,4,31,7,245,false,false,true
-111516,[蔵]Aegleseeker,Silentroom vs Frums,其他游戏,maimai でらっくす FESTiVAL,DX,advanced,8,8.5,-,312,17,18,23,20,390,false,false,true
+111516,[蔵]Aegleseeker,Silentroom vs Frums,宴会場,maimai でらっくす FESTiVAL,utage,【蔵】,14+?,14.6,,,,,,,,true,true,true
 111545,[餡]隠密あんみつDX,"カルロス袴田 feat. 日南めい, 古川由彩",宴会場,maimai でらっくす BUDDiES,utage,【餡】,12+?,12.7,,444,10,8,,278,740,true,true,true
 111557,[蛸]不機嫌なスリーカード,HIMEHINA,宴会場,maimai でらっくす PRiSM,utage,【蛸】,13?,13,,467,130,16,18,62,693,true,true,true
 111577,[両]はんぶんこ,三枝明那,宴会場,maimai でらっくす BUDDiES,utage,【両】,12?,12,,354,42,64,37,12,509,true,true,true
