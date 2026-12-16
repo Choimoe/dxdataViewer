@@ -1447,8 +1447,8 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 10191,脳漿炸裂ガール,れるりり,niconico＆ボーカロイド,maimai でらっくす,dx,advanced,6,6,-,220,19,5,8,4,256,false,true,true
 10193,セツナトリップ,Last Note.,niconico＆ボーカロイド,maimai でらっくす FESTiVAL,dx,basic,2,2,-,88,8,4,8,6,114,false,true,true
 10193,セツナトリップ,Last Note.,niconico＆ボーカロイド,maimai でらっくす FESTiVAL,dx,advanced,7+,7.8,-,208,16,12,43,7,286,false,true,true
-10199,チルノのパーフェクトさんすう教室,ARM＋夕野ヨシミ(IOSYS)feat. miko,東方Project,,dx,basic,3,3,-,147,9,4,6,2,168,false,true,false
-10199,チルノのパーフェクトさんすう教室,ARM＋夕野ヨシミ(IOSYS)feat. miko,東方Project,,dx,advanced,6,6.5,-,262,12,4,11,6,295,false,true,false
+10199,チルノのパーフェクトさんすう教室,ARM＋夕野ヨシミ(IOSYS)feat. miko,東方Project,maimai でらっくす CiRCLE,dx,basic,3,3,-,147,9,4,6,2,168,false,true,true
+10199,チルノのパーフェクトさんすう教室,ARM＋夕野ヨシミ(IOSYS)feat. miko,東方Project,maimai でらっくす CiRCLE,dx,advanced,6,6.5,-,262,12,4,11,6,295,false,true,true
 10201,魔理沙は大変なものを盗んでいきました,ARM＋夕野ヨシミ(IOSYS)feat. 藤咲かりん,東方Project,maimai GreeN,dx,basic,3,3,-,143,8,4,8,6,169,false,true,true
 10201,魔理沙は大変なものを盗んでいきました,ARM＋夕野ヨシミ(IOSYS)feat. 藤咲かりん,東方Project,maimai GreeN,dx,advanced,6,6.5,-,257,12,7,11,4,291,false,true,true
 10202,Grip & Break down !!,SOUND HOLIC feat. Nana Takahashi,東方Project,maimai でらっくす FESTiVAL,dx,basic,5,5,-,170,19,3,7,25,224,false,true,true
@@ -1909,8 +1909,8 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 11194,ベノム,かいりきベア feat.flower,niconico＆ボーカロイド,maimai でらっくす Splash,dx,advanced,6,6.5,-,287,24,6,12,7,336,false,true,true
 11195,マネマネサイコトロピック,かいりきベア feat.GUMI,niconico＆ボーカロイド,maimai でらっくす Splash,dx,basic,5,5,-,120,25,4,4,3,156,false,true,true
 11195,マネマネサイコトロピック,かいりきベア feat.GUMI,niconico＆ボーカロイド,maimai でらっくす Splash,dx,advanced,7,7.2,-,287,29,16,8,6,346,false,true,true
-11197,劣等上等,Giga / Vivid BAD SQUAD × 鏡音リン・レン「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」,niconico＆ボーカロイド,maimai でらっくす PRiSM,dx,basic,4,4,-,78,9,4,4,6,101,false,true,true
-11197,劣等上等,Giga / Vivid BAD SQUAD × 鏡音リン・レン「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」,niconico＆ボーカロイド,maimai でらっくす PRiSM,dx,advanced,6,6.5,-,134,10,8,33,4,189,false,true,true
+11197,劣等上等,Giga / Vivid BAD SQUAD × 鏡音リン・レン「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」,niconico＆ボーカロイド,,dx,basic,4,4,-,78,9,4,4,6,101,false,true,false
+11197,劣等上等,Giga / Vivid BAD SQUAD × 鏡音リン・レン「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」,niconico＆ボーカロイド,,dx,advanced,6,6.5,-,134,10,8,33,4,189,false,true,false
 11198,アスノヨゾラ哨戒班,Orangestar feat.IA,niconico＆ボーカロイド,maimai でらっくす Splash,dx,basic,4,4,-,108,8,6,16,4,142,false,true,true
 11198,アスノヨゾラ哨戒班,Orangestar feat.IA,niconico＆ボーカロイド,maimai でらっくす Splash,dx,advanced,7,7,-,250,17,8,27,5,307,false,true,true
 11199,悪戯センセーション,森羅万象,東方Project,maimai でらっくす Splash,dx,basic,4,4,-,161,4,2,8,4,179,false,true,true
@@ -1949,8 +1949,8 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 11216,felys -final remix-,onoken,ゲーム＆バラエティ,maimai でらっくす Splash,dx,advanced,7+,7.7,-,257,45,12,24,7,345,false,true,true
 11217,Pretender,Official髭男dism,POPS＆アニメ,,dx,basic,2,2,-,91,10,5,8,6,120,false,true,false
 11217,Pretender,Official髭男dism,POPS＆アニメ,,dx,advanced,5,5,-,166,29,7,13,4,219,false,true,false
-11218,自傷無色,ササノマリイ / 25時、ナイトコードで。 × 初音ミク「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」,niconico＆ボーカロイド,maimai でらっくす PRiSM,dx,basic,2,2,-,68,4,2,15,2,91,false,true,true
-11218,自傷無色,ササノマリイ / 25時、ナイトコードで。 × 初音ミク「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」,niconico＆ボーカロイド,maimai でらっくす PRiSM,dx,advanced,5,5.8,-,140,10,9,13,5,177,false,true,true
+11218,自傷無色,ササノマリイ / 25時、ナイトコードで。 × 初音ミク「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」,niconico＆ボーカロイド,,dx,basic,2,2,-,68,4,2,15,2,91,false,true,false
+11218,自傷無色,ササノマリイ / 25時、ナイトコードで。 × 初音ミク「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」,niconico＆ボーカロイド,,dx,advanced,5,5.8,-,140,10,9,13,5,177,false,true,false
 11219,Prismatic,CielArc,東方Project,maimai でらっくす Splash,dx,basic,3,3,-,114,14,3,12,6,149,false,true,true
 11219,Prismatic,CielArc,東方Project,maimai でらっくす Splash,dx,advanced,7,7.4,-,358,14,3,12,8,395,false,true,true
 11221,"≠彡""/了→",水野健治,maimai,maimai でらっくす Splash,dx,basic,5,5,-,227,15,4,12,4,262,false,true,true
@@ -3203,12 +3203,12 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 11877,Luminescence,米虾Fomiki & 初云CLoudie,ゲーム＆バラエティ,maimai でらっくす PRiSM PLUS,dx,advanced,7+,7.6,-,316,20,16,26,2,380,false,true,true
 11878,Pixel Galaxy,Snail's House,ゲーム＆バラエティ,maimai でらっくす PRiSM PLUS,dx,basic,3,3,-,130,10,8,13,6,167,false,true,true
 11878,Pixel Galaxy,Snail's House,ゲーム＆バラエティ,maimai でらっくす PRiSM PLUS,dx,advanced,7,7.4,-,285,13,12,21,3,334,false,true,true
-11880,CiRCLE CAMPAiGN,サツキ feat.天音かなた,maimai,,dx,basic,4,4,-,223,9,8,6,8,254,false,true,false
-11880,CiRCLE CAMPAiGN,サツキ feat.天音かなた,maimai,,dx,advanced,7+,7.8,-,337,18,15,28,7,405,false,true,false
-11881,Magical Paradox,Mr.Asyu,maimai,,dx,basic,5,5,-,227,30,4,15,3,279,false,true,false
-11881,Magical Paradox,Mr.Asyu,maimai,,dx,advanced,8,8.5,-,319,16,13,46,6,400,false,true,false
-11882,殿ッ！？ご乱心！？,Shu feat. 天羽しろっぷ,maimai,,dx,basic,6,6,-,258,14,6,13,12,303,false,true,false
-11882,殿ッ！？ご乱心！？,Shu feat. 天羽しろっぷ,maimai,,dx,advanced,8,8,-,264,25,12,30,14,345,false,true,false
+11880,CiRCLE CAMPAiGN,サツキ feat.天音かなた,maimai,maimai でらっくす CiRCLE,dx,basic,4,4,-,223,9,8,6,8,254,false,true,true
+11880,CiRCLE CAMPAiGN,サツキ feat.天音かなた,maimai,maimai でらっくす CiRCLE,dx,advanced,7+,7.8,-,337,18,15,28,7,405,false,true,true
+11881,Magical Paradox,Mr.Asyu,maimai,maimai でらっくす CiRCLE,dx,basic,5,5,-,227,30,4,15,3,279,false,true,true
+11881,Magical Paradox,Mr.Asyu,maimai,maimai でらっくす CiRCLE,dx,advanced,8,8.5,-,319,16,13,46,6,400,false,true,true
+11882,殿ッ！？ご乱心！？,Shu feat. 天羽しろっぷ,maimai,maimai でらっくす CiRCLE,dx,basic,6,6,-,258,14,6,13,12,303,false,true,true
+11882,殿ッ！？ご乱心！？,Shu feat. 天羽しろっぷ,maimai,maimai でらっくす CiRCLE,dx,advanced,8,8,-,264,25,12,30,14,345,false,true,true
 11883,廃墟にいますキャンペーン,吉田夜世 feat.ちっく。,maimai,,dx,basic,5,5,-,235,18,3,8,6,270,false,true,false
 11883,廃墟にいますキャンペーン,吉田夜世 feat.ちっく。,maimai,,dx,advanced,8,8,-,326,19,8,46,8,407,false,true,false
 11884,Customized Justice,Kobaryo,maimai,,dx,basic,6,6,-,266,18,6,11,7,308,false,true,false
@@ -3241,10 +3241,10 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 11897,Sky Trails,La prière,maimai,,dx,advanced,8,8,-,364,11,16,13,6,410,false,true,false
 11898,7 Wonders,削除,maimai,,dx,basic,6,6,-,200,25,6,11,20,262,false,true,false
 11898,7 Wonders,削除,maimai,,dx,advanced,8,8.2,-,298,25,13,18,2,356,false,true,false
-11899,イーヴィルガール,Fushi feat.吉乃,オンゲキ＆CHUNITHM,,dx,basic,4,4,-,196,15,4,6,6,227,false,true,false
-11899,イーヴィルガール,Fushi feat.吉乃,オンゲキ＆CHUNITHM,,dx,advanced,7+,7.8,-,345,18,8,28,5,404,false,true,false
-11900,Dazzle hop,Sampling Masters MEGA,オンゲキ＆CHUNITHM,,dx,basic,6,6,-,229,5,11,14,14,273,false,true,false
-11900,Dazzle hop,Sampling Masters MEGA,オンゲキ＆CHUNITHM,,dx,advanced,9,9,-,389,12,19,24,6,450,false,true,false
+11899,イーヴィルガール,Fushi feat.吉乃,オンゲキ＆CHUNITHM,maimai でらっくす CiRCLE,dx,basic,4,4,-,196,15,4,6,6,227,false,true,true
+11899,イーヴィルガール,Fushi feat.吉乃,オンゲキ＆CHUNITHM,maimai でらっくす CiRCLE,dx,advanced,7+,7.8,-,345,18,8,28,5,404,false,true,true
+11900,Dazzle hop,Sampling Masters MEGA,オンゲキ＆CHUNITHM,maimai でらっくす CiRCLE,dx,basic,6,6,-,229,5,11,14,14,273,false,true,true
+11900,Dazzle hop,Sampling Masters MEGA,オンゲキ＆CHUNITHM,maimai でらっくす CiRCLE,dx,advanced,9,9,-,389,12,19,24,6,450,false,true,true
 11901,ラストピースに祝福と栄光を,cosMo＠暴走P,オンゲキ＆CHUNITHM,,dx,basic,7,7,-,312,8,6,28,9,363,false,true,false
 11901,ラストピースに祝福と栄光を,cosMo＠暴走P,オンゲキ＆CHUNITHM,,dx,advanced,9,9,-,426,25,13,40,20,524,false,true,false
 11902,WakeUP MakeUP FEVER!,曲：アオワイファイ／歌：オンゲキシューターズ,オンゲキ＆CHUNITHM,,dx,basic,2,2,-,136,17,2,8,4,167,false,true,false
@@ -3255,32 +3255,32 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 11904,ICEBURN,Srav3R,オンゲキ＆CHUNITHM,,dx,advanced,8,8,-,363,15,10,10,4,402,false,true,false
 11905,Daredevil Glaive,Artifact,オンゲキ＆CHUNITHM,,dx,basic,5,5,-,203,11,6,20,9,249,false,true,false
 11905,Daredevil Glaive,Artifact,オンゲキ＆CHUNITHM,,dx,advanced,7+,7.8,-,320,14,7,24,10,375,false,true,false
-11906,Unwelcome School,Mitsukiyo「ブルーアーカイブ -Blue Archive-」,ゲーム＆バラエティ,,dx,basic,4,4,-,172,9,4,10,9,204,false,true,false
-11906,Unwelcome School,Mitsukiyo「ブルーアーカイブ -Blue Archive-」,ゲーム＆バラエティ,,dx,advanced,7,7.2,-,258,12,6,28,7,311,false,true,false
-11907,彩りキャンバス,SUGAR RUSH「ブルーアーカイブ -Blue Archive-」,ゲーム＆バラエティ,,dx,basic,3,3,-,88,13,2,6,3,112,false,true,false
-11907,彩りキャンバス,SUGAR RUSH「ブルーアーカイブ -Blue Archive-」,ゲーム＆バラエティ,,dx,advanced,6,6.5,-,169,16,8,11,4,208,false,true,false
-11908,死ぬな！,こっちのけんと,POPS＆アニメ,,dx,basic,3,3,-,141,19,4,19,6,189,false,true,false
-11908,死ぬな！,こっちのけんと,POPS＆アニメ,,dx,advanced,7,7.5,-,296,11,7,13,4,331,false,true,false
-11909,どんぐりGAME,こっちのけんと,POPS＆アニメ,,dx,basic,2,2,-,134,13,4,10,5,166,false,true,false
-11909,どんぐりGAME,こっちのけんと,POPS＆アニメ,,dx,advanced,6,6.5,-,207,19,7,28,14,275,false,true,false
+11906,Unwelcome School,Mitsukiyo「ブルーアーカイブ -Blue Archive-」,ゲーム＆バラエティ,maimai でらっくす CiRCLE,dx,basic,4,4,-,172,9,4,10,9,204,false,true,true
+11906,Unwelcome School,Mitsukiyo「ブルーアーカイブ -Blue Archive-」,ゲーム＆バラエティ,maimai でらっくす CiRCLE,dx,advanced,7,7.2,-,258,12,6,28,7,311,false,true,true
+11907,彩りキャンバス,SUGAR RUSH「ブルーアーカイブ -Blue Archive-」,ゲーム＆バラエティ,maimai でらっくす CiRCLE,dx,basic,3,3,-,88,13,2,6,3,112,false,true,true
+11907,彩りキャンバス,SUGAR RUSH「ブルーアーカイブ -Blue Archive-」,ゲーム＆バラエティ,maimai でらっくす CiRCLE,dx,advanced,6,6.5,-,169,16,8,11,4,208,false,true,true
+11908,死ぬな！,こっちのけんと,POPS＆アニメ,maimai でらっくす CiRCLE,dx,basic,3,3,-,141,19,4,19,6,189,false,true,true
+11908,死ぬな！,こっちのけんと,POPS＆アニメ,maimai でらっくす CiRCLE,dx,advanced,7,7.5,-,296,11,7,13,4,331,false,true,true
+11909,どんぐりGAME,こっちのけんと,POPS＆アニメ,maimai でらっくす CiRCLE,dx,basic,2,2,-,134,13,4,10,5,166,false,true,true
+11909,どんぐりGAME,こっちのけんと,POPS＆アニメ,maimai でらっくす CiRCLE,dx,advanced,6,6.5,-,207,19,7,28,14,275,false,true,true
 11910,君だったから,中野家の五つ子,POPS＆アニメ,,dx,basic,3,3,-,132,8,5,8,4,157,false,true,false
 11910,君だったから,中野家の五つ子,POPS＆アニメ,,dx,advanced,6,6.5,-,219,8,8,28,4,267,false,true,false
-11911,Overdose,なとり,POPS＆アニメ,,dx,basic,1,1,-,84,10,3,4,2,103,false,true,false
-11911,Overdose,なとり,POPS＆アニメ,,dx,advanced,6,6.5,-,181,8,4,11,5,209,false,true,false
-11912,Bring it on,ROF-MAO,POPS＆アニメ,,dx,basic,3,3,-,141,10,6,10,7,174,false,true,false
-11912,Bring it on,ROF-MAO,POPS＆アニメ,,dx,advanced,6,6.5,-,233,10,10,28,6,287,false,true,false
+11911,Overdose,なとり,POPS＆アニメ,maimai でらっくす CiRCLE,dx,basic,1,1,-,84,10,3,4,2,103,false,true,true
+11911,Overdose,なとり,POPS＆アニメ,maimai でらっくす CiRCLE,dx,advanced,6,6.5,-,181,8,4,11,5,209,false,true,true
+11912,Bring it on,ROF-MAO,POPS＆アニメ,maimai でらっくす CiRCLE,dx,basic,3,3,-,141,10,6,10,7,174,false,true,true
+11912,Bring it on,ROF-MAO,POPS＆アニメ,maimai でらっくす CiRCLE,dx,advanced,6,6.5,-,233,10,10,28,6,287,false,true,true
 11913,モニタリング,DECO*27,niconico＆ボーカロイド,,dx,basic,3,3,-,123,11,4,8,7,153,false,true,false
 11913,モニタリング,DECO*27,niconico＆ボーカロイド,,dx,advanced,6,6.2,-,202,8,9,26,3,248,false,true,false
 11914,テトリス,柊マグネタイト,niconico＆ボーカロイド,,dx,basic,4,4,-,218,7,4,9,8,246,false,true,false
 11914,テトリス,柊マグネタイト,niconico＆ボーカロイド,,dx,advanced,7,7,-,320,19,8,24,8,379,false,true,false
 11915,み　む　かｩ　わ　ナ　イ　ス　ト　ラ　イ,ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ,niconico＆ボーカロイド,,dx,basic,3,3,-,135,6,4,19,20,184,false,true,false
 11915,み　む　かｩ　わ　ナ　イ　ス　ト　ラ　イ,ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ,niconico＆ボーカロイド,,dx,advanced,6,6.7,-,264,16,10,18,22,330,false,true,false
-11916,有頂天ドリーマーズ,森羅万象,東方Project,,dx,basic,4,4,-,135,13,4,7,4,163,false,true,false
-11916,有頂天ドリーマーズ,森羅万象,東方Project,,dx,advanced,7,7.2,-,262,14,7,13,6,302,false,true,false
-11917,Eureka,sasakure.UK × ArmyTom (w/z Bitplane),ゲーム＆バラエティ,,dx,basic,3,3,-,172,10,5,6,4,197,false,true,false
-11917,Eureka,sasakure.UK × ArmyTom (w/z Bitplane),ゲーム＆バラエティ,,dx,advanced,7+,7.7,-,262,28,8,24,6,328,false,true,false
-11918,ニルヴの心臓,TJ.hangneil + Atomic Sphere feat.Annabel,ゲーム＆バラエティ,,dx,basic,6,6,-,278,8,12,9,4,311,false,true,false
-11918,ニルヴの心臓,TJ.hangneil + Atomic Sphere feat.Annabel,ゲーム＆バラエティ,,dx,advanced,8,8,-,340,15,8,28,3,394,false,true,false
+11916,有頂天ドリーマーズ,森羅万象,東方Project,maimai でらっくす CiRCLE,dx,basic,4,4,-,135,13,4,7,4,163,false,true,true
+11916,有頂天ドリーマーズ,森羅万象,東方Project,maimai でらっくす CiRCLE,dx,advanced,7,7.2,-,262,14,7,13,6,302,false,true,true
+11917,Eureka,sasakure.UK × ArmyTom (w/z Bitplane),ゲーム＆バラエティ,maimai でらっくす CiRCLE,dx,basic,3,3,-,172,10,5,6,4,197,false,true,true
+11917,Eureka,sasakure.UK × ArmyTom (w/z Bitplane),ゲーム＆バラエティ,maimai でらっくす CiRCLE,dx,advanced,7+,7.7,-,262,28,8,24,6,328,false,true,true
+11918,ニルヴの心臓,TJ.hangneil + Atomic Sphere feat.Annabel,ゲーム＆バラエティ,maimai でらっくす CiRCLE,dx,basic,6,6,-,278,8,12,9,4,311,false,true,true
+11918,ニルヴの心臓,TJ.hangneil + Atomic Sphere feat.Annabel,ゲーム＆バラエティ,maimai でらっくす CiRCLE,dx,advanced,8,8,-,340,15,8,28,3,394,false,true,true
 11919,エンジェル ドリーム,「太鼓の達人」より,ゲーム＆バラエティ,maimai でらっくす PRiSM,dx,basic,3,3,-,174,18,4,18,4,218,false,true,true
 11919,エンジェル ドリーム,「太鼓の達人」より,ゲーム＆バラエティ,maimai でらっくす PRiSM,dx,advanced,7+,7.8,-,309,19,12,7,8,355,false,true,true
 11920,Hurtling Boys,さだきち「太鼓の達人」より,ゲーム＆バラエティ,maimai でらっくす PRiSM,dx,basic,5,5,-,201,9,4,10,9,233,false,true,true
@@ -3345,8 +3345,8 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 11949,むしみこうにゃーのハッピッピー,ARM×狐夢想 feat. miko×山本椛,東方Project,,dx,advanced,7+,7.7,-,239,17,8,11,6,281,false,true,false
 11950,ラプラスショコラ,Kai,niconico＆ボーカロイド,,dx,basic,2,2,-,130,11,6,7,4,158,false,true,false
 11950,ラプラスショコラ,Kai,niconico＆ボーカロイド,,dx,advanced,6,6.2,-,211,18,8,11,6,254,false,true,false
-11951,サイエンス,MIMI,niconico＆ボーカロイド,,dx,basic,4,4,-,162,13,8,8,4,195,false,true,false
-11951,サイエンス,MIMI,niconico＆ボーカロイド,,dx,advanced,7+,7.7,-,356,12,6,26,4,404,false,true,false
+11951,サイエンス,MIMI,niconico＆ボーカロイド,maimai でらっくす CiRCLE,dx,basic,4,4,-,162,13,8,8,4,195,false,true,true
+11951,サイエンス,MIMI,niconico＆ボーカロイド,maimai でらっくす CiRCLE,dx,advanced,7+,7.7,-,356,12,6,26,4,404,false,true,true
 11952,KNØCK ØUT!!,DIVELA feat.ラングドシャ,maimai,,dx,basic,4,4,-,182,10,5,8,7,212,false,true,false
 11952,KNØCK ØUT!!,DIVELA feat.ラングドシャ,maimai,,dx,advanced,7+,7.8,-,296,13,6,10,4,329,false,true,false
 11953,Aides,tokiwa×むﾄ,maimai,,dx,basic,4,4,-,185,14,4,8,6,217,false,true,false
@@ -3389,7 +3389,7 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 100070,[即]ジングルベル,SEGA Sound Unit [H.],maimai,,std,advanced,8+,8.6,-,149,26,5,,5,185,false,true,false
 100199,[蛸]チルノのパーフェクトさんすう教室,ARM＋夕野ヨシミ(IOSYS)feat. miko,宴会場,maimai でらっくす BUDDiES,utage,【蛸】,12+?,12.7,,58,217,27,,7,309,true,true,true
 100206,[星]しゅわスパ大作戦☆,SOUND HOLIC feat. Nana Takahashi,宴会場,maimai でらっくす BUDDiES,utage,【星】,13?,13,,405,54,81,,34,574,true,true,true
-100207,[蛸]時空を超えて久しぶり！,アルル(CV 園崎未恵)「ぷよぷよ」,宴会場,maimai GreeN,utage,【蛸】,12+?,12.7,,478,119,18,20,8,643,true,true,true
+100207,[蛸]時空を超えて久しぶり！,アルル(CV 園崎未恵)「ぷよぷよ」,宴会場,maimai でらっくす CiRCLE,utage,【蛸】,12+?,12.7,,478,119,18,20,8,643,true,true,true
 100220,[宴]セガサターン起動音[H.][Remix],Hiro,宴会場,maimai でらっくす BUDDiES,utage,【宴】,13+?,13.7,,904,,2,,44,950,true,true,true
 100224,[傾]ウサテイ,あまね＋ビートまりお(COOL＆CREATE),東方Project,maimai GreeN,std,basic,5,5,-,137,8,4,,10,159,false,true,true
 100224,[傾]ウサテイ,あまね＋ビートまりお(COOL＆CREATE),東方Project,maimai GreeN,std,advanced,8,8.2,-,224,28,12,,5,269,false,true,true
@@ -3472,15 +3472,15 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 111488,[覚]スカーレット警察のゲットーパトロール24時,七条レタスグループ,宴会場,maimai でらっくす BUDDiES,utage2p,【覚】,12?,12,,182,8,68,170,34,462,true,true,true
 111513,[回]回る空うさぎ,Orangestar,宴会場,maimai でらっくす BUDDiES,utage,【回】,11?,11,,,,32,221,1,254,true,true,true
 111516,[蔵]Aegleseeker,Silentroom vs Frums,宴会場,maimai でらっくす FESTiVAL,utage,【蔵】,14+?,14.6,,,,,,,,true,true,true
-111545,[餡]隠密あんみつDX,"カルロス袴田 feat. 日南めい, 古川由彩",宴会場,maimai でらっくす BUDDiES,utage,【餡】,12+?,12.7,,444,10,8,,278,740,true,true,true
+111545,[餡]隠密あんみつDX,"カルロス袴田 feat. 日南めい, 古川由彩",宴会場,maimai でらっくす CiRCLE,utage,【餡】,12+?,12.7,,444,10,8,,278,740,true,true,true
 111557,[蛸]不機嫌なスリーカード,HIMEHINA,宴会場,maimai でらっくす PRiSM,utage,【蛸】,13?,13,,467,130,16,18,62,693,true,true,true
 111577,[両]はんぶんこ,三枝明那,宴会場,maimai でらっくす BUDDiES,utage,【両】,12?,12,,354,42,64,37,12,509,true,true,true
 111597,[息]ノンブレス・オブリージュ,ピノキオピー,宴会場,maimai でらっくす BUDDiES,utage,【息】,13+?,13.7,,803,89,15,1,17,925,true,true,true
 111628,[逆]WE'RE BACK!!,Zekk,宴会場,maimai でらっくす PRiSM PLUS,utage,【逆】,12+?,12.7,,489,47,56,26,30,648,true,true,true
 111636,[奏]さくゆいたいそう,さくゆい,宴会場,maimai でらっくす BUDDiES,utage2p,【奏】,12+?,12.7,,795,268,121,99,132,1415,true,true,true
 111638,[耐]星界ちゃんと可不ちゃんのおつかい合騒曲,南ノ南,宴会場,maimai でらっくす PRiSM PLUS,utage,【耐】,14?,14,,866,21,277,84,49,1297,true,true,true
-111670,[奏]のじゃロリック,なみぐる feat.ちょこ 桃寝ちのい,宴会場,maimai でらっくす PRiSM,utage2p,【奏】,13?,13,,1158,128,148,40,193,1667,true,true,true
-111697,[音]ラビットホール,DECO*27,宴会場,maimai でらっくす PRiSM,utage,【音】,13+?,13.7,,956,19,120,32,68,1195,true,true,true
+111670,[奏]のじゃロリック,なみぐる feat.ちょこ 桃寝ちのい,宴会場,maimai でらっくす CiRCLE,utage2p,【奏】,13?,13,,1158,128,148,40,193,1667,true,true,true
+111697,[音]ラビットホール,DECO*27,宴会場,maimai でらっくす CiRCLE,utage,【音】,13+?,13.7,,956,19,120,32,68,1195,true,true,true
 111714,[匿]匿名M,ピノキオピー,宴会場,maimai でらっくす PRiSM PLUS,utage2p,【匿】,13+?,13.7,,896,59,108,52,16,1131,true,true,true
 111715,[嘘]ライアーダンサー,マサラダ,宴会場,maimai でらっくす PRiSM,utage,【嘘】,12+?,12.7,,157,,158,,47,362,true,true,true
 111770,[協]Ultimate taste,ぱらどっと,宴会場,maimai でらっくす PRiSM PLUS,utage2p,【協】,13+?,13.7,,1177,327,169,203,67,1943,true,true,true
@@ -3490,7 +3490,7 @@ songId,songTitle,artist,category,version,sheetType,difficulty,level,internalLeve
 111838,[助]メズマライザー,サツキ feat.初音ミク・重音テト,宴会場,maimai でらっくす PRiSM PLUS,utage2p,【助】,13+?,13.7,,1230,272,153,179,209,2043,true,true,true
 111852,[好]好きな惣菜発表ドラゴン,ンバヂ,宴会場,maimai でらっくす PRiSM PLUS,utage,【好】,14?,14,,689,61,123,28,25,926,true,true,true
 111859,[騒]ありきたりな恋の歌,GYARI,宴会場,maimai でらっくす PRiSM PLUS,utage2p,【騒】,13+?,13.7,,783,129,144,249,287,1592,true,true,true
-111908,[耐]死ぬな！,こっちのけんと,宴会場,,utage,【耐】,13?,13,,438,44,64,65,61,672,true,true,false
+111908,[耐]死ぬな！,こっちのけんと,宴会場,maimai でらっくす CiRCLE,utage,【耐】,13?,13,,438,44,64,65,61,672,true,true,true
 111914,[音]テトリス,柊マグネタイト,宴会場,,utage,【音】,13?,13,,753,71,58,22,54,958,true,true,false
 111919,[充]エンジェル ドリーム,「太鼓の達人」より,宴会場,maimai でらっくす PRiSM,utage2p,【充】,11?,11,,790,88,98,42,56,1074,true,true,true
 120227,[r]Garakuta Doll Play,t+pazolite,宴会場,maimai でらっくす BUDDiES,utage,【r】,14?,14,,769,34,177,,19,999,true,true,true
