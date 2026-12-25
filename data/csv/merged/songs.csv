@@ -1699,7 +1699,7 @@ id,title,artist,bpm,category,version,releaseDate,isNew,isLocked,sheetCount,dxdat
 11986,AiAe,DJ'TEKINA//SOMETHING a.k.a ゆよゆっぺ,180,ゲーム＆バラエティ,,,false,false,4,true,false,true
 100018,[協]Love You,Q;indivi [cover],135,宴会場,maimai でらっくす BUDDiES,,false,false,1,true,true,true
 100022,[蔵]In Chaos,Hiro「Crackin’DJ」,140,宴会場,maimai でらっくす BUDDiES,,false,false,1,true,true,true
-100070,[即]ジングルベル,SEGA Sound Unit [H.],100,maimai,,,false,false,9,true,false,true
+100070,[即]ジングルベル,,,,,,false,false,0,false,false,true
 100121,[撫]スイートマジック,,,,,,false,false,0,false,false,true
 100199,[蛸]チルノのパーフェクトさんすう教室,ARM＋夕野ヨシミ(IOSYS)feat. miko,175,宴会場,maimai でらっくす BUDDiES,,false,false,1,true,true,true
 100206,[星]しゅわスパ大作戦☆,SOUND HOLIC feat. Nana Takahashi,140,宴会場,maimai でらっくす BUDDiES,,false,false,1,true,true,true
